@@ -7,3 +7,9 @@
 
 - Node.js can now act as a WebSocket client, but Node.js v22 does not provide a built-in native WebSocket server implementation. 
 
+## Typescript
+- ts-node is a TypeScript execution environment for Node.js. It allows you to run TypeScript code directly in Node.js without the need to compile it first. `npm i -D ts-node`, `npx ts-node example.ts`
+
+- Transpilation is the process of converting source code from one language to another. In the case of TypeScript, it's the process of converting TypeScript code to JavaScript code. This is necessary because browsers and Node.js don't run TypeScript code directly. The most common way to run TypeScript code is to compile it to JavaScript first. You can do this using the TypeScript compiler tsc.  `npm i -D typescript`, `npx tsc example.ts`
+
+## Asynchronous work
